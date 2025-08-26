@@ -9,13 +9,13 @@ export default function Qualifications() {
                 <h1 className="font-serif text-5xl sm:text-8xl">Qualifications</h1>
             </div>
             {/* Grid */}
-            <div className="grid grid-cols-5 grid-rows-5 gap-4">
-                <div className="font-sans col-span-3 row-span-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+               <div className="font-sans col-span-1">
                     <CertificateCard 
                         imageSrc="https://pll.harvard.edu/sites/default/files/styles/16_9_medium/public/course/CS50P_pll.png?itok=YoOeOqcS"
                         title="Harvard CS50P"
                         description="Harvard’s own Python course, taught by David Malan."
-                        certificateLink="123"
+                        certificateLink="https://cs50.harvard.edu/certificates/1c916c7e-ea47-400b-8f8e-a5528e834428"
                         />
                 </div>
             </div>

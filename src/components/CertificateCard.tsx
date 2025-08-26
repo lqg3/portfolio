@@ -23,22 +23,22 @@ export default  function CertificateCard({
                 alt={title}
             />
             <div className="flex flex-col justify-start items-start self-stretch flex-grow-0 flex-shrink-0 relative">
-                <h2 className="self-stretch font-serif flex-grow-0 flex-shrink-0 w-full text-[64px] text-left text-white">
+                <h2 className="self-stretch font-serif flex-grow-0 flex-shrink-0 w-full text-2xl text-left text-white">
                     {title}
                 </h2>
-                <p className="self-stretch font-sans flex-grow-0 flex-shrink-0 w-full text-[32px] text-left text-white">
+                <p className="self-stretch font-sans flex-grow-0 flex-shrink-0 w-full text-xl text-left text-white">
                     {description}
                 </p>
             </div>
             <div className="flex flex-col justify-start items-start self-stretch flex-grow-0 flex-shrink-0 relative">
-                <h3 className="self-stretch font-serif flex-grow-0 flex-shrink-0 w-full text-[40px] text-left text-white">
+                <h3 className="self-stretch font-serif flex-grow-0 flex-shrink-0 w-full text-lg text-left text-white">
                     Certificate Link
                 </h3>
                 <a
                     href={certificateLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="self-stretch flex-grow-0 flex-shrink-0 w-full text-[32px] text-left text-white underline hover:text-blue-300 transition-colors"
+                    className="self-stretch flex-grow-0 flex-shrink-0 w-full text-lg text-left text-white underline hover:text-blue-300 transition-colors"
                 >
                     {certificateLinkText}
                 </a>
